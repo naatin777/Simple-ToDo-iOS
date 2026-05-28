@@ -1,0 +1,37 @@
+{
+  "configurations" : [
+    {
+      "id" : "76E61A81-50F1-4074-8405-16F9B9CD5631",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:ToDo.xcodeproj",
+      "identifier" : "6B0794DE2FBEF630006A8D60",
+      "name" : "ToDo"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:ToDo.xcodeproj",
+        "identifier" : "6B0794F72FBEF631006A8D60",
+        "name" : "ToDoTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:ToDo.xcodeproj",
+        "identifier" : "6B0795012FBEF631006A8D60",
+        "name" : "ToDoUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

@@ -1,0 +1,21 @@
+
+/* Class = "UINavigationItem"; title = "ToDo"; ObjectID = "LU1-Zx-2fO"; */
+"LU1-Zx-2fO.title" = "ToDo";
+
+/* Class = "UINavigationItem"; title = "Settings"; ObjectID = "jm5-JF-NNV"; */
+"jm5-JF-NNV.title" = "設定";
+
+/* Class = "UISegmentedControl"; tIO-n1-Wh2.segmentTitles[0] = "Light"; ObjectID = "tIO-n1-Wh2"; */
+"tIO-n1-Wh2.segmentTitles[0]" = "ライト";
+
+/* Class = "UISegmentedControl"; tIO-n1-Wh2.segmentTitles[1] = "System"; ObjectID = "tIO-n1-Wh2"; */
+"tIO-n1-Wh2.segmentTitles[1]" = "システム";
+
+/* Class = "UISegmentedControl"; tIO-n1-Wh2.segmentTitles[2] = "Dark"; ObjectID = "tIO-n1-Wh2"; */
+"tIO-n1-Wh2.segmentTitles[2]" = "ダーク";
+
+/* Class = "UIButton"; configuration.title = "Add"; ObjectID = "uxz-Da-JoG"; */
+"uxz-Da-JoG.configuration.title" = "追加";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "uxz-Da-JoG"; */
+"uxz-Da-JoG.normalTitle" = "追加";
